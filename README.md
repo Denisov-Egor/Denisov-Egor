@@ -2,8 +2,8 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=750&height=50&lines=C+%7C+C%2B%2B+%7C+Linux+%7C+Systems+Programming&repeat=true"
-    alt="C | C++ | Linux | Systems Programming"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=780&height=55&lines=C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Linux;Low-Level+%26+Systems+Programming;Algorithms+%26+Data+Structures;Building+TerminalNotes;Creating+VirtualPet&repeat=true&random=false"
+    alt="C, C++, C#, Python, Linux, systems programming, algorithms, TerminalNotes, VirtualPet"
   />
 </p>
 
